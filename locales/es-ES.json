@@ -611,5 +611,13 @@
   "{{name}}, {{size}}, modified {{date}}": "{{name}}, {{size}}, modificado {{date}}",
   "Open folder {{name}}": "Abrir carpeta {{name}}",
   "Delete folder {{name}}": "Eliminar carpeta {{name}}",
-  "Retry loading files": "Reintentar carga de archivos"
+  "Retry loading files": "Reintentar carga de archivos",
+  "Too many requests. Please try again later.": "Demasiadas solicitudes. Por favor, inténtalo de nuevo más tarde.",
+  "The server response was too large to load.": "La respuesta del servidor era demasiado grande para cargar.",
+  "No release notes found.": "No se encontraron notas de la versión.",
+  "You appear to be offline. Check your connection and try again.": "Parece que estás sin conexión. Comprueba tu conexión e inténtalo de nuevo.",
+  "Something went wrong while loading release notes.": "Algo salió mal al cargar las notas de la versión.",
+  "Auto-advance": "Reproducción automática",
+  "Quality": "Calidad",
+  "Auto": "Automático"
 }

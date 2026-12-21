@@ -611,5 +611,14 @@
   "{{name}}, {{size}}, modified {{date}}": "{{name}}, {{size}}, modified {{date}}",
   "Open folder {{name}}": "Open folder {{name}}",
   "Delete folder {{name}}": "Delete folder {{name}}",
-  "Retry loading files": "Retry loading files"
+  "Retry loading files": "Retry loading files",
+  "Too many requests. Please try again later.": "Too many requests. Please try again later.",
+  "The server response was too large to load.": "The server response was too large to load.",
+  "No release notes found.": "No release notes found.",
+  "You appear to be offline. Check your connection and try again.": "You appear to be offline. Check your connection and try again.",
+  "Something went wrong while loading release notes.": "Something went wrong while loading release notes.",
+  "Auto-advance": "Auto-advance",
+  "Quality": "Quality",
+  "Auto": "Auto",
+  "What's New": "What's New"
 }
