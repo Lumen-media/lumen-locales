@@ -636,5 +636,8 @@
   "Folder name": "Folder name",
   "Rename": "Rename",
   "Folder renamed: {{name}}": "Folder renamed: {{name}}",
-  "Failed to rename folder": "Failed to rename folder"
+  "Failed to rename folder": "Failed to rename folder",
+  "File moved to {{folder}}": "File moved to {{folder}}",
+  "Root": "Root",
+  "Failed to move file": "Failed to move file"
 }
