@@ -636,5 +636,8 @@
   "Folder name": "Nome da pasta",
   "Rename": "Renomear",
   "Folder renamed: {{name}}": "Pasta renomeada: {{name}}",
-  "Failed to rename folder": "Falha ao renomear pasta"
+  "Failed to rename folder": "Falha ao renomear pasta",
+  "File moved to {{folder}}": "Arquivo movido para {{folder}}",
+  "Root": "Raiz",
+  "Failed to move file": "Falha ao mover arquivo"
 }

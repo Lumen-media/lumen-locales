@@ -636,5 +636,8 @@
   "Folder name": "Nombre de la carpeta",
   "Rename": "Renombrar",
   "Folder renamed: {{name}}": "Carpeta renombrada: {{name}}",
-  "Failed to rename folder": "Error al renombrar la carpeta"
+  "Failed to rename folder": "Error al renombrar la carpeta",
+  "File moved to {{folder}}": "Archivo movido a {{folder}}",
+  "Root": "Raíz",
+  "Failed to move file": "Error al mover archivo"
 }
