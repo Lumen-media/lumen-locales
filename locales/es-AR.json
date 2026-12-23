@@ -588,6 +588,7 @@
   "Add files to {{media}}": "Agregar archivos a {{media}}",
   "Play next": "Reproducir siguiente",
   "Open folder": "Abrir carpeta",
+  "Move to parent folder": "Mover a carpeta padre",
   "Download": "Descargar",
   "YouTube": "YouTube",
   "Failed to open folder": "Error al abrir carpeta",
