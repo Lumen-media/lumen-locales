@@ -625,5 +625,16 @@
   "Auto-advance": "Reproducción automática",
   "Quality": "Calidad",
   "Auto": "Automático",
-  "What's New": "Novedades"
+  "What's New": "Novedades",
+  "Create new folder": "Crear nueva carpeta",
+  "Create a new subfolder inside {{name}}": "Crear una nueva subcarpeta dentro de {{name}}",
+  "Create a new folder at the root level": "Crear una nueva carpeta en el nivel raíz",
+  "Create new folder in {{label}}": "Crear nueva carpeta en {{label}}",
+  "Folder created: {{name}}": "Carpeta creada: {{name}}",
+  "Failed to create folder": "Error al crear la carpeta",
+  "New folder": "Nueva carpeta",
+  "Folder name": "Nombre de la carpeta",
+  "Rename": "Renombrar",
+  "Folder renamed: {{name}}": "Carpeta renombrada: {{name}}",
+  "Failed to rename folder": "Error al renombrar la carpeta"
 }

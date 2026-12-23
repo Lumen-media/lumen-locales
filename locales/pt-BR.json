@@ -625,5 +625,16 @@
   "Auto-advance": "Avanço automático",
   "Quality": "Qualidade",
   "Auto": "Auto",
-  "What's New": "Novidades"
+  "What's New": "Novidades",
+  "Create new folder": "Criar nova pasta",
+  "Create a new subfolder inside {{name}}": "Criar uma nova subpasta dentro de {{name}}",
+  "Create a new folder at the root level": "Criar uma nova pasta no nível raiz",
+  "Create new folder in {{label}}": "Criar nova pasta em {{label}}",
+  "Folder created: {{name}}": "Pasta criada: {{name}}",
+  "Failed to create folder": "Falha ao criar pasta",
+  "New folder": "Nova pasta",
+  "Folder name": "Nome da pasta",
+  "Rename": "Renomear",
+  "Folder renamed: {{name}}": "Pasta renomeada: {{name}}",
+  "Failed to rename folder": "Falha ao renomear pasta"
 }

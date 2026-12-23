@@ -625,5 +625,16 @@
   "Auto-advance": "Auto-advance",
   "Quality": "Quality",
   "Auto": "Auto",
-  "What's New": "What's New"
+  "What's New": "What's New",
+  "Create new folder": "Create new folder",
+  "Create a new subfolder inside {{name}}": "Create a new subfolder inside {{name}}",
+  "Create a new folder at the root level": "Create a new folder at the root level",
+  "Create new folder in {{label}}": "Create new folder in {{label}}",
+  "Folder created: {{name}}": "Folder created: {{name}}",
+  "Failed to create folder": "Failed to create folder",
+  "New folder": "New folder",
+  "Folder name": "Folder name",
+  "Rename": "Rename",
+  "Folder renamed: {{name}}": "Folder renamed: {{name}}",
+  "Failed to rename folder": "Failed to rename folder"
 }
